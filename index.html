@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0f1a16">
+  <title>Bryan Glot Fong</title>
+  <meta name="description" content="Bryan Alexander Glot Fong — estudiante DAM, CEAC FP Burjassot (Valencia). Web, portafolio y currículum.">
+  <link rel="icon" href="assets/icon-web.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Victor+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    /* ============================================================
+       TOKENS
+       ============================================================ */
+@keyframes pulse{0%,to{opacity:1}
+50%{opacity:.4}}
+:root{--menta:#A8E6CF;--verde-te:#3E7C6B;--naranja:#FF8A3D;--naranja-hover:#e67528;--amanecer:#F2C14E;--papel:#F6F4EF;--tinta:#0f1a16;--surface:rgba(23, 38, 32, 0.78);--surface-hover:rgba(42, 62, 54, 0.9);--border:rgba(168, 230, 207, 0.22);--mono:'Victor Mono', ui-monospace, monospace;--sans:'Nunito', system-ui, -apple-system, sans-serif}
+*,::after,::before{box-sizing:border-box}
+body,html{height:100%}
+body{margin:0;font:400 15px/1.6 var(--sans);color:var(--papel);background:var(--tinta)url(assets/000-background.jpg)center/cover no-repeat fixed;-webkit-font-smoothing:antialiased;min-height:100vh;min-height:100dvh;padding:max(20px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) max(20px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--naranja);outline-offset:3px;border-radius:10px}
+::selection{background:var(--menta);color:var(--tinta)}
+.head .tag,.main{align-items:center}
+.main{max-width:420px;margin:0 auto;display:flex;flex-direction:column;gap:24px;padding:24px 0}
+.avatar{width:140px;height:140px;border-radius:50%;overflow:hidden;background:#1e3029;display:block;flex-shrink:0}
+.avatar img{width:100%;height:100%;object-fit:cover;display:block}
+.head{text-align:center}
+.head h1{font:700 clamp(28px,7vw,36px)/1.1 var(--mono);color:var(--menta);margin:0 0 8px;letter-spacing:-.02em}
+.head p{font:400 14px/1.55 var(--sans);color:rgba(255,255,255);margin:0;max-width:36ch;margin-inline:auto}
+.head .tag{display:inline-flex;gap:6px;margin-bottom:14px;padding:4px 10px;font:700 10px/1 var(--mono);letter-spacing:.1em;color:var(--naranja);background:rgba(255,138,61,.1);border:1px solid rgba(255,138,61,.3);border-radius:999px;text-transform:uppercase}
+.head .tag::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--naranja);animation:pulse 2s infinite}
+.sites{display:flex;flex-direction:column;gap:10px;width:100%}
+.site-btn{display:flex;align-items:center;gap:14px;padding:16px 18px;background:var(--surface);border:1px solid var(--border);border-radius:14px;color:var(--papel);transition:background .2s,border-color .2s,transform .2s;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);min-height:60px}
+.site-btn:focus-visible,.site-btn:hover{background:var(--surface-hover);border-color:var(--menta);transform:translateY(-2px)}
+.site-btn.primary{background:var(--naranja);border-color:var(--naranja);color:#fff}
+.site-btn.primary:focus-visible,.site-btn.primary:hover{background:var(--naranja-hover);border-color:var(--naranja-hover)}
+.site-btn .ico{width:24px;height:24px;flex-shrink:0;color:var(--menta)}
+.site-btn.primary .ico{color:#fff}
+.site-btn .txt{flex:1;display:flex;flex-direction:column;gap:2px}
+.site-btn .title{font:700 15px/1.2 var(--mono);letter-spacing:-.01em}
+.site-btn .sub{font:400 11px/1.3 var(--mono);color:rgba(246,244,239,.55)}
+.site-btn.primary .sub{color:rgba(255,255,255,.85)}
+.site-btn .arrow{width:18px;height:18px;color:rgba(246,244,239,.45);transition:transform .2s,color .2s}
+.site-btn:focus-visible .arrow,.site-btn:hover .arrow{transform:translateX(4px);color:var(--menta)}
+.site-btn.primary .arrow{color:rgba(255,255,255,.75)}
+.site-btn.primary:focus-visible .arrow,.site-btn.primary:hover .arrow{color:#fff}
+.social,.social-btn{justify-content:center}
+.social{display:flex;gap:12px;margin-top:8px}
+.social-btn{display:inline-flex;align-items:center;width:44px;height:44px;background:var(--surface);border:1px solid var(--border);border-radius:50%;color:var(--menta);transition:background .2s,border-color .2s,color .2s,transform .2s;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.social-btn:focus-visible,.social-btn:hover{background:var(--naranja);border-color:var(--naranja);color:#fff;transform:translateY(-3px)}
+.social-btn svg{width:18px;height:18px}
+footer{margin-top:12px;font:400 11px/1.4 var(--mono);color:rgba(255,255,255);text-align:center}
+@media (min-width:720px){.main{max-width:480px;padding:48px 0;gap:28px}
+.avatar{width:160px;height:160px}
+.head h1{font-size:40px}
+.head p{font-size:15px}
+.site-btn{padding:18px 22px}
+.site-btn .title{font-size:16px}}
+@media (prefers-reduced-motion:reduce){*,::after,::before{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+  </style>
+</head>
+<body>
+  <main class="main">
+    <!-- Avatar circular -->
+    <a href="https://github.com/BryanGF-hg" class="avatar" aria-label="Perfil de GitHub de Bryan">
+      <img src="assets/ImagenFormaldeBryanGlotFong.jpg" alt="Bryan Glot Fong">
+    </a>
+    <!-- Cabecera -->
+    <header class="head">
+      <h1>Bryan Glot Fong</h1>
+      <p>Estudiante de 2º de DAM en CEAC FP Burjassot. Desarrollo web, apps móviles y herramientas con PHP, Python, Kotlin y TypeScript.</p>
+    </header>
+    <!-- Botones principales -->
+    <nav class="sites" aria-label="Mis sitios">
+      <a class="site-btn" href="/web/">
+        <img class="ico" src="assets/icon-web.svg" alt="" aria-hidden="true">
+        <span class="txt">
+          <span class="title">Web personal</span>
+          <span class="sub">bryangf-hg.github.io/web</span>
+        </span>
+        <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+      </a>
+
+      <a class="site-btn" href="/portafolio/">
+        <img class="ico" src="assets/icon-portafolio.svg" alt="" aria-hidden="true">
+        <span class="txt">
+          <span class="title">Portafolio</span>
+          <span class="sub">bryangf-hg.github.io/portafolio</span>
+        </span>
+        <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+      </a>
+
+      <a class="site-btn" href="/curriculum/">
+        <img class="ico" src="assets/icon-curriculum.svg" alt="" aria-hidden="true">
+        <span class="txt">
+          <span class="title">Currículum</span>
+          <span class="sub">bryangf-hg.github.io/curriculum</span>
+        </span>
+        <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+      </a>
+
+      <a class="site-btn primary" href="https://drive.google.com/uc?export=download&id=1sDiyTO3K8WhCrhiZ3d7QIPm8FFA3a3oF">
+        <img class="ico" src="assets/icon-download.svg" alt="" aria-hidden="true">
+        <span class="txt">
+          <span class="title">Descargar CV</span>
+          <span class="sub">PDF · Google Drive</span>
+        </span>
+        <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4"/></svg>
+      </a>
+
+    </nav>
+
+    <!-- Iconos sociales -->
+    <div class="social" aria-label="Redes">
+      <a class="social-btn" href="https://github.com/BryanGF-hg" target="_blank" rel="noopener" aria-label="GitHub">
+        <img src="assets/icon-github.svg" alt="" aria-hidden="true">
+      </a>
+      <a class="social-btn" href="https://www.linkedin.com/in/bryanglotfong/" target="_blank" rel="noopener" aria-label="LinkedIn">
+        <img src="assets/icon-linkedin.svg" alt="" aria-hidden="true">
+      </a>
+      <a class="social-btn" href="mailto:bryan.alexander.glot.fong@alu.ceacfp.es" aria-label="Correo electrónico">
+        <img src="assets/icon-email.svg" alt="" aria-hidden="true">
+      </a>
+    </div>
+    <footer>© 2026 · bryangf-hg.github.io</footer>
+  </main>
+</body>
+</html>
